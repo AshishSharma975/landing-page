@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    overflow: hidden;
+}
+
+/* HEADER */
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 80px;
+    z-index: 20;
+    position: relative;
+}
+.logo img{
+    height: 3.5vw;
+}
+
+/* TITLE CENTER */
+.title{
+    position: absolute;
+    top: 52%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.title h1{
+    font-size: 70px;
+    font-weight: 700;
+    letter-spacing: 38px;
+    text-transform: uppercase;
+}
+
+.title h3{
+    font-size: 15px;
+    margin-top: 8px;
+    letter-spacing: 12px;
+    text-transform: uppercase;
+}
+
+/* COMMON IMAGE STYLE */
+.img_group .img{
+    position: absolute;
+    width: 300px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+/* EXACT POSITION CLONED FROM MARVIN THEME */
+
+/* LEFT TOP */
+.img1{
+    left: 70px;
+    top: 130px;
+    transform: rotate(-10deg);
+}
+
+/* CENTER TOP */
+.img2{
+    left: 50%;
+    top: 60px;
+    transform: translateX(-50%) rotate(4deg);
+}
+
+/* RIGHT TOP */
+.img3{
+    right: 70px;
+    top: 140px;
+    transform: rotate(7deg);
+}
+
+/* LEFT BOTTOM */
+.img4{
+    left: 250px;
+    bottom: -40px;
+    transform: rotate(11deg);
+}
+
+/* RIGHT BOTTOM */
+.img5{
+    right: 200px;
+    bottom: -60px;
+    transform: rotate(-12deg);
+}
+
+/* BURGER ICON */
+.menu span{
+    width: 45px;
+    height: 4px;
+    background: #000;
+    display: block;
+    margin: 6px 0;
+}
